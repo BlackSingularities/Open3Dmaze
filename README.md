@@ -7,7 +7,7 @@
 
 <p align="center">
   <strong>Labirynt sterowany pochyleniem telefonu, w którym płaska plansza ożywa: ściany wyrastają w stronę gracza i przechylają się razem z ekranem.</strong><br>
-  <em>Labirynt sterowany pochyleniem telefonu, w którym płaska plansza ożywa: ściany wyrastają w stronę gracza i przechylają się razem z ekranem.</em>
+  <em>A maze you steer by tilting the phone, where the flat board comes alive: the walls rise towards the player and lean together with the screen.</em>
 </p>
 
 <p align="center">
