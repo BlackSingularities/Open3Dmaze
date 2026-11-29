@@ -11,13 +11,63 @@
       "title": "Przechyl telefon, *ściany ożyją*",
       "lead": "Kulka toczy się tam, gdzie pochylisz telefon, a ściany labiryntu wyrastają w stronę gracza i przechylają się razem z ekranem.",
       "shots": [
-        { "src": "../screenshots/android/01-menu.png", "caption": "Tryby gry" },
-        { "src": "../screenshots/android/02-gra.png", "caption": "Kampania" },
-        { "src": "../screenshots/android/04-pulapki.png", "caption": "Pułapki" },
-        { "src": "../screenshots/android/03-wlasny.png", "caption": "Własny labirynt" }
+        {
+          "src": "../screenshots/android/01-menu.png",
+          "caption": "Tryby gry"
+        },
+        {
+          "src": "../screenshots/android/02-gra.png",
+          "caption": "Kampania"
+        },
+        {
+          "src": "../screenshots/android/04-pulapki.png",
+          "caption": "Pułapki"
+        },
+        {
+          "src": "../screenshots/android/03-wlasny.png",
+          "caption": "Własny labirynt"
+        }
       ],
-      "features": ["5 światów, 60 poziomów", "labirynt dnia", "tryb bez końca", "dziury, lód i portale", "Mrok i Zen", "osiągnięcia"],
-      "meta": "Android 10 lub nowszy"
+      "features": [
+        "5 światów, 60 poziomów",
+        "labirynt dnia",
+        "tryb bez końca",
+        "dziury, lód i portale",
+        "Mrok i Zen",
+        "osiągnięcia"
+      ],
+      "meta": "Android 10 lub nowszy",
+      "en": {
+        "file": "android-en.png",
+        "title": "Tilt the phone, *the walls come alive*",
+        "lead": "The ball rolls wherever you tilt the phone, and the maze walls rise towards you and lean together with the screen.",
+        "features": [
+          "5 worlds, 60 levels",
+          "daily maze",
+          "endless mode",
+          "holes, ice and portals",
+          "Darkness and Zen",
+          "achievements"
+        ],
+        "meta": "Android 10 or newer",
+        "shots": [
+          {
+            "caption": "Game modes"
+          },
+          {
+            "caption": "Campaign"
+          },
+          {
+            "caption": "Traps"
+          },
+          {
+            "caption": "Custom maze"
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "en": {
+    "label": "game · 3D maze steered by tilting"
+  }
 }
