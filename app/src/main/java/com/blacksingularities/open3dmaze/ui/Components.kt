@@ -45,6 +45,7 @@ import com.blacksingularities.open3dmaze.data.Store
 
 const val AUTHOR_URL = "https://redzikowski.com"
 const val COFFEE_URL = "https://buycoffee.to/adamredzikowski"
+const val PAYPAL_URL = "https://paypal.me/AdamRedzikowski"
 
 @Composable
 fun accentColor(): Color {
@@ -226,6 +227,15 @@ fun Credits(modifier: Modifier = Modifier) {
             Text("☕", fontSize = 16.sp)
             Spacer(Modifier.width(8.dp))
             Text("Postaw kawę na buycoffee.to", color = Palette.OnCoffee, fontWeight = FontWeight.Bold, fontSize = 14.sp)
+        }
+        Spacer(Modifier.height(8.dp))
+        Row(
+            Modifier.heightIn(min = 46.dp).clip(RoundedCornerShape(50)).background(androidx.compose.ui.graphics.Color(0xFF0070BA))
+                .clickable { runCatching { uri.openUri(PAYPAL_URL) } }.padding(horizontal = 20.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.Center,
+        ) {
+            Text("Wesprzyj przez PayPal", color = androidx.compose.ui.graphics.Color.White, fontWeight = FontWeight.Bold, fontSize = 14.sp)
         }
     }
 }
